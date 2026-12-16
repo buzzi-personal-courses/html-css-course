@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>11d</title>
+    <style>
+      p {
+        font-family: Arial;
+        font-size: 15px;
+        margin: 0;
+				vertical-align: middle;
+      }
+
+			.grid {
+				display: grid;
+				grid-template-columns: 1fr 1fr 1fr;
+				align-items: center;
+			}
+
+      .outer {
+        padding: 8px;
+        box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+        margin-right: 15px;
+      }
+
+      .picture {
+        width: 200px; height: 200px;
+        object-fit: cover;
+      }
+
+      .name {
+        font-weight: bold;
+        margin-top: 3px; margin-bottom: 5px;
+      }
+
+      
+
+      button {
+        background-color: rgb(44, 134, 224);
+		    color: white;
+		    border: none;
+		    border-radius: 5px;
+        padding-top: 10px; padding-bottom: 10px;
+        padding-left: 14px; padding-right: 14px;
+      }
+
+			.profile-info {
+				display: grid;
+				grid-template-columns: 30px 1fr;
+				column-gap: 5px;
+				align-items: center;
+			}
+
+			.pfp {
+				width: 30px;
+				height: 30px;
+				object-fit: cover;
+				border-radius: 25px;
+				vertical-align: middle;
+				margin-bottom: 6px;
+			}
+
+			.info {
+        color: rgb(94, 94, 94);
+        margin-bottom: 8px;
+				vertical-align: middle;
+      }
+    </style>
+  </head>
+
+  <body>
+		<div class="grid">
+			<!-- number 1 -->
+    <div class="outer">
+			<div class="picture-row">
+      	<img class="picture" src="cat.jpg">
+			</div>
+
+			<div>
+      	<p class="name">Oliver</p>
+      	<div class="profile-info">
+					<img class="pfp" src="dog-2.jpg">
+					<p class="info">2 mutual friends</p>
+				</div>
+      	<button>Add Friend</button>
+			</div>
+    </div>
+
+		<!-- number 2 -->
+    <div class="outer">
+			<div class="picture-row">
+      	<img class="picture" src="cat-2.png">
+			</div>
+
+			<div>
+      	<p class="name">Mimi</p>
+      	<div class="profile-info">
+					<img class="pfp" src="dog-2.jpg">
+					<p class="info">3 mutual friends</p>
+				</div>
+      	<button>Add Friend</button>
+			</div>
+    </div>
+
+		<!-- number 3-->
+    <div class="outer">
+			<div class="picture-row">
+      	<img class="picture" src="dog.png">
+			</div>
+
+			<div>
+      	<p class="name">Rex</p>
+      	<div class="profile-info">
+					<img class="pfp" src="dog-2.jpg">
+					<p class="info">4 mutual friends</p>
+				</div>
+      	<button>Add Friend</button>
+			</div>
+    </div>
+		</div>
+  </body>
+</html>
