@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>13b</title>
+		<style>
+			p {
+				margin: 0;
+			}
+			.flexbox {
+				height: 50px;
+				display: flex;
+			}
+
+			.one {
+				background-color: lightpink;
+				width: 100px;
+			}
+
+			.two {
+				background-color: lightblue;
+				width: 200px;
+			}
+
+			.row2 {
+				display: flex;
+				flex-direction: row;
+				justify-content: space-between;
+			}
+
+			.row2-p {
+				background-color: black;
+				color: white;
+			}
+		</style>
+	</head>
+
+	<body>
+		<div class="flexbox">
+			<div class="one"></div>
+			<div class="two">
+				<div class="row1">row1</div>
+				<div class="row2">
+					<p class="row2-p">row2</p>
+					<p class="row2-p">row2</p>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
