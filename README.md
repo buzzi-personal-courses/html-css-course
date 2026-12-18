@@ -15,8 +15,8 @@ Link to the full course:
 - [x] Nested Layouts Technique
 - [x] CSS Grid
 - [x] Flexbox
-- [ ] Nested Flexbox
-- [ ] CSS Position
-- [ ] Position Absolute and Relative
-- [ ] Finishing the project
-- [ ] More CSS features
+- [x] Nested Flexbox
+- [x] CSS Position
+- [x] Position Absolute and Relative
+- [x] Finishing the project
+- [x] More CSS features
