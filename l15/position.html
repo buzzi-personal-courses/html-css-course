@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CSS Position practice</title>
+    <style>
+      body {
+        height: 3000px; padding-top: 60px; padding-left: 80px;
+      }
+
+      .header {
+        background-color: black;
+        color: white;
+        position: fixed;
+        top: 0; left: 0; right: 0;
+        height: 50px;
+        z-index: 1;
+      }
+
+      .sidebar {
+        background-color: lightseagreen;
+        color: white;
+        position: fixed;
+        bottom: 0; left: 0; top: 50px;
+        width: 72px;
+      }
+      .one {
+        background-color: lightblue;
+        width: 200px; height: 200px;
+        position: static;
+      }
+
+      .two {
+        background-color: lightgray;
+        width: 200px; height: 200px;
+        position: relative;
+      }
+
+      .absolute {
+        position: absolute;
+        background-color: midnightblue; color: white;
+        right: 10px;
+        top: 60px;
+      }
+
+      .close-button {
+        position: absolute;
+        background-color: midnightblue; color: white;
+        right: 0px;
+        top: 0px;
+      }
+
+      .timestamp {
+        position: absolute;
+        background-color: midnightblue; color: white;
+        right: 10px;
+        bottom: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="header">header</div>
+    <div class="sidebar">sidebar
+      <div class="close-button">X</div>
+    </div>
+    <div class="absolute">absolute</div>
+    <div class="one">div 1</div>
+    <div class="two">div 2
+      <div class="timestamp">15:46</div>
+    </div>
+  </body>
+</html>
