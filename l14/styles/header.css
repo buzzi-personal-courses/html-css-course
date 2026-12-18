@@ -3,6 +3,16 @@
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+  
+  /* ----- l14 css position ----*/
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  background-color: white;
+
+  /* adding a border to just 1 side*/
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: rgb(225,225,225);
 }
 
 /* ------------------------------------------------*/

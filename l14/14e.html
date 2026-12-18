@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>14e</title>
+    <style>
+      body {
+        height: 3000px;
+        padding-top: 60px;
+      }
+
+      .header {
+        background-color: white;
+        position: fixed;
+        top: 0; left: 0; right: 0;
+        height: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 10px; padding-bottom: 10px;
+        padding-left: 50px; padding-right: 50px;
+      }
+
+      .left-section {
+        display: flex;
+        align-items: center;
+      }
+
+      .profile-picture {
+        height: 60px; width: 60px;
+        object-fit: cover;
+        border-radius: 30px;
+        margin-right: 10px;
+      }
+
+      .username {
+        font-family: Arial;
+        font-weight: bold;
+      }
+
+      .add-friend-button {
+        margin-right: 10px;
+        border: none;
+        background-color: rgb(34, 137, 255); color: white;
+        padding-top: 8px; padding-bottom: 8px;
+        padding-left: 10px; padding-right: 10px;
+        border-radius: 5px;
+        font-weight: bold;
+      }
+
+      .message-button {
+        margin-right: 10px;
+        border: none;
+        background-color: rgb(214, 214, 214);
+        padding-top: 8px; padding-bottom: 8px;
+        padding-left: 10px; padding-right: 10px;
+        border-radius: 5px;
+        font-weight: bold;
+      }
+
+    </style>
+  </head>
+
+  <body>
+    <div class="header">
+      <div class="left-section">
+        <img class="profile-picture" src="cat.jpg">
+        <div class="username">Oliver Cat</div>
+      </div>
+      <div class="right-section">
+        <button class="add-friend-button">Add Friend</button>
+        <button class="message-button">Message</button>
+      </div>
+      </div>
+  </body>
+</html>

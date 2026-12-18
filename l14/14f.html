@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>14f</title>
+  <style>
+    body {
+      height: 3000px;
+    }
+
+    .sidebar-one {
+      background-color: rgb(32, 34, 37);
+      position: fixed;
+      width: 100px;
+      top: 0;
+      bottom: 0;
+      left: 0;
+
+      padding-top: 10px;
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+
+    .profile-picture {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 30px;
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+
+    .sidebar-two {
+      background-color: rgb(48, 49, 54);
+      position: fixed;
+      left: 100px;
+      top: 0;
+      bottom: 0;
+      width: 200px;
+      padding-top: 15px;
+      padding-left: 15px;
+      padding-right: 15px;
+    }
+
+    .top-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      color: rgb(218, 218, 218);
+      font-family: Arial;
+      margin-left: 10px;
+    }
+
+    .section-icon {
+      color: rgb(218, 218, 218);
+      font-family: Arial;
+      margin-right: 10px;
+    }
+
+    .channel {
+      font-family: Arial;
+      color: rgb(146, 146, 146);
+      margin-left: 10px;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="sidebar-one">
+    <img class="profile-picture" src="cat.jpg">
+    <img class="profile-picture" src="cat.jpg">
+    <img class="profile-picture" src="cat.jpg">
+  </div>
+
+  <div class="sidebar-two">
+    <div class="top-section">
+      <div class="section-title">INFO</div>
+      <div class="section-icon">+</div>
+    </div>
+    <div class="channel"># new-videos</div>
+    <div class="channel"># updates</div>
+    <div class="channel"># faq</div>
+  </div>
+</body>
+
+</html>
