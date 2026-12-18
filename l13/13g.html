@@ -9,6 +9,7 @@
  			}
 
 			.outer {
+				font-family: Arial;
 				padding: 20px;
 				width: 600px;
 				display: flex;
@@ -19,56 +20,61 @@
 			}
 
 			.profile-image {
-				background-color: gray;
 				width: 80px; height: 80px;
 				border-radius: 40px;
 				object-fit: cover;
 			}
 
 			.tweet {
-				background-color: lightblue;
 				flex: 1;
 			}
 
 			.tweet-author {
-				border-style: solid; border-width: 2px; border-color: red;
 				display: flex;
-				justify-content: space-between;
 			}
 
-			.tweet-text {
-				border-style: solid; border-width: 2px; border-color: red;
+			.tweet-author-name {
+				font-weight: bold;
+				margin-right: 10px;
+				font-size: 18px;
 			}
 
-			.tweet-attachment-section {
-				border-style: solid; border-width: 2px; border-color: red;
+			.tweet-author-handle {
+				color: gray;
+				font-size: 18px;
+			}
+			
+			.tweet-text-paragraph {
+				font-size: 20px;
+				margin-top: 8px;
 			}
 
 			.tweet-attachment {
 				display: flex;
 				align-items: center;
-				justify-content: center;
 				margin-top: 10px; margin-bottom: 10px;
+				border-radius: 20px;
+				overflow: hidden;
+				border-style: solid; border-width: 1px; border-color: lightgray;
 			}
 
 			.video-preview {
-				width: 130px; height: 150px;
-				border-style: solid; border-width: 2px; border-color: blue;
+				width: 150px; height: 130px;
+				background-color: lightgray;
 			}
 
 			.video-info {
-				width: 200px; height: 150px;
-				border-style: solid; border-width: 2px; border-color: blue;
+				flex: 1;
+				padding: 15px;
 			}
 
 			.video-site-link {
-				width: 198px; height: 50px;
-				border-style: solid; border-width: 2px; border-color: red;
+				color: gray;
+				margin-bottom: 10px;
 			}
 
 			.video-title {
-				width: 198px; height: 95px;
-				border-style: solid; border-width: 2px; border-color: red;
+				font-size: 16px;
 			}
 		</style>
 	</head>
@@ -76,7 +82,7 @@
 	<body>
 		<div class="outer">
 			<div class="profile-picture">
-				<img class="profile-image" src="cat.jpg"></img>
+				<img class="profile-image" src="cat.jpg">
 			</div>
 			<div class="tweet">
 				<div class="tweet-author">
@@ -84,24 +90,20 @@
 					<p class="tweet-author-handle">@SuperSimpleDev</p>
 				</div>
 				<div class="tweet-text">
-					<p>What is backend web development? A complete overview. New video is up!</p>
+					<p class="tweet-text-paragraph">What is backend web development? A complete overview. New video is up!</p>
 				</div>
-				<div class="tweet-attachment-section">
-					<div class="tweet-attachment">
-						<div class="video-preview"></div>
-						<div class="video-info">
-							<div class="video-site-link">
-								<p>youtube.com</p>
-							</div>
-							<div class="video-title">
-								<p>Backend web development — a complete overview (2021)</p>
-							</div>
-					</div>
+				<div class="tweet-attachment">
+					<div class="video-preview"></div>
+					<div class="video-info">
+						<div class="video-site-link">
+							<p>youtube.com</p>
+						</div>
+						<div class="video-title">
+							<p>Backend web development — a complete overview (2021)</p>
+						</div>
 					</div>
 				</div>
-					
 				</div>
 			</div>
-		</div>
 	</body>
 </html>
